@@ -1,0 +1,52 @@
+{
+    "P001": {
+        "name": "Muhammad Ibraheem",
+        "city": "Mardan",
+        "age": 23,
+        "gender": "male",
+        "height":1.65,
+        "weight": 62,
+        "bmi": 28.06,
+        "disease": "H-pylori"
+    },
+    "P002": {
+        "name": "Safiullah",
+        "city": "Aza Khel",
+        "age": 24,
+        "gender": "male",
+        "height":1.65,
+        "weight": 62,
+        "bmi": 19.06,
+        "disease": "Dil Ki Bimari"
+    },
+    "P003": {
+        "name": "Muhammad Ashiq",
+        "city": "Peshawar",
+        "age": 23,
+        "gender": "male",
+        "height":1.65,
+        "weight": 62,
+        "bmi": 27.06,
+        "disease": "Dil Ki Bimari"
+    },
+    "P004": {
+        "name": "Muhammad Dawood",
+        "city": "Swabi",
+        "age": 23,
+        "gender": "male",
+        "height":1.65,
+        "weight": 62,
+        "bmi": 27.06,
+        "disease": "Dimakhi Marz"
+    },
+    "P005": {
+        "name": "Muhammad Haroon",
+        "city": "Charsadda",
+        "age": 23,
+        "gender": "male",
+        "height":1.65,
+        "weight": 62,
+        "bmi": 27.06,
+        "disease": "Eye Problem"
+    }
+}
