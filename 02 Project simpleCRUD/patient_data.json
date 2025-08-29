@@ -4,7 +4,7 @@
         "city": "Mardan",
         "age": 23,
         "gender": "male",
-        "height":1.65,
+        "height":1.68,
         "weight": 62,
         "bmi": 28.06,
         "disease": "H-pylori"
@@ -24,7 +24,7 @@
         "city": "Peshawar",
         "age": 23,
         "gender": "male",
-        "height":1.65,
+        "height":1,
         "weight": 62,
         "bmi": 27.06,
         "disease": "Dil Ki Bimari"
@@ -34,7 +34,7 @@
         "city": "Swabi",
         "age": 23,
         "gender": "male",
-        "height":1.65,
+        "height":2.65,
         "weight": 62,
         "bmi": 27.06,
         "disease": "Dimakhi Marz"
@@ -44,7 +44,7 @@
         "city": "Charsadda",
         "age": 23,
         "gender": "male",
-        "height":1.65,
+        "height":3.65,
         "weight": 62,
         "bmi": 27.06,
         "disease": "Eye Problem"
